@@ -1,8 +1,8 @@
 class Wkt < Formula
   desc "Git worktrees, opened as tmux sessions or Herdr workspaces on request"
   homepage "https://github.com/wmxscott/wkt"
-  url "https://github.com/wmxscott/wkt/archive/refs/tags/v2.3.0.tar.gz"
-  sha256 "8d08def5b9fc4c2bb161b05e7c2b7d1864706c754c26a0305fef395acc03a5bb"
+  url "https://github.com/wmxscott/wkt/archive/refs/tags/v2.4.0.tar.gz"
+  sha256 "e2acb54f67e02cb0c67572922477cc970ae2ea74e3d6843e950ab6317c814f1c"
   license "MIT"
   head "https://github.com/wmxscott/wkt.git", branch: "main"
 
@@ -18,7 +18,8 @@ class Wkt < Formula
       Running wkt with no arguments opens a picker. It needs fzf 0.59 or newer:
         brew install fzf
       To have the picker follow macOS's light and dark mode, install
-      https://github.com/wmxscott/theme-monitor, or set WKT_THEME.
+      https://github.com/wmxscott/theme-monitor, or set WKT_THEME. Without
+      it, inside tmux 3.8 or newer, it follows your terminal's mode.
       Its icons need a Nerd Font in your terminal.
     EOS
   end
