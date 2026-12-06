@@ -3,8 +3,8 @@ class Tmuxkit < Formula
 
   desc "Opinionated tmux setup for git worktrees and coding agents"
   homepage "https://github.com/wmxscott/tmuxkit"
-  url "https://github.com/wmxscott/tmuxkit/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "26bc677587a14a8506fc74f0b8a946d354dcac98cd19ed0ba1b4cd9f7c7556a1"
+  url "https://github.com/wmxscott/tmuxkit/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "ead86214d155c9dec16f49d1867198b5acc4ebc074c3c84fb6b300d5bd2144d4"
   license "MIT"
   head "https://github.com/wmxscott/tmuxkit.git", branch: "main"
 
