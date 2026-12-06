@@ -1,8 +1,8 @@
 class ThemeMonitor < Formula
   desc "Write the macOS light/dark appearance to a file whenever it changes"
   homepage "https://github.com/wmxscott/theme-monitor"
-  url "https://github.com/wmxscott/theme-monitor/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "51712660fb07d3c65a4a499d14468a84df461ce050a38dd35c31493a44a7a33e"
+  url "https://github.com/wmxscott/theme-monitor/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "ef4d8d1132d507e29e3158788474330cf8277b83dfaaa02a3654891c9e4b599f"
   license "MIT"
   head "https://github.com/wmxscott/theme-monitor.git", branch: "main"
 
