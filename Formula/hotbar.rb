@@ -3,8 +3,8 @@ class Hotbar < Formula
 
   desc "Keyboard toolbar for tmux that opens your tools in popups"
   homepage "https://github.com/wmxscott/hotbar"
-  url "https://github.com/wmxscott/hotbar/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "37cdb078d6198a66c7d8317236b77a4a66c4d8d24310e404242444d3e0e2088a"
+  url "https://github.com/wmxscott/hotbar/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "5cccc1e0c6e642b072f2b9b90ccc8bfa4ffd2700d383aa565ccd0908960725cb"
   license "MIT"
   head "https://github.com/wmxscott/hotbar.git", branch: "main"
 
