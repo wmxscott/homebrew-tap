@@ -15,6 +15,7 @@ brew tap wmxscott/tap
 | [`seckey-dialog`](https://github.com/wmxscott/seckey-dialog) | Native macOS PIN, passphrase and touch prompts for gpg-agent and ssh, for hardware security keys |
 | [`switchboard`](https://github.com/wmxscott/switchboard) | Keyboard-only tmux session switcher grouped by git repo, with Claude Code agent status in the picker and the status bar |
 | [`theme-monitor`](https://github.com/wmxscott/theme-monitor) | Writes the macOS light/dark appearance to a file whenever it changes, so terminal tools can follow dark mode |
+| [`tmuxkit`](https://github.com/wmxscott/tmuxkit) | An opinionated tmux setup for git worktrees and coding agents: tmux, fzf, switchboard, wkt and hotbar wired together, loaded from one line of a plain `tmux.conf` |
 | [`upkeep`](https://github.com/wmxscott/upkeep) | Runs your update commands (brew, mise, npm and the like) in parallel, on demand or on a catch-up schedule |
 | [`wkt`](https://github.com/wmxscott/wkt) | Git worktrees in a `.bare` layout, one command each, opened as tmux sessions or Herdr workspaces on request |
 
