@@ -3,8 +3,8 @@ class Switchboard < Formula
 
   desc "Keyboard-only tmux session switcher with coding agent state"
   homepage "https://github.com/wmxscott/switchboard"
-  url "https://github.com/wmxscott/switchboard/archive/refs/tags/v1.10.0.tar.gz"
-  sha256 "50799aff78c553605c4a0c49cb0871bfa244e4a06e7b3a6f74c5bc7230fa83ef"
+  url "https://github.com/wmxscott/switchboard/archive/refs/tags/v1.11.0.tar.gz"
+  sha256 "1464f1633c6f99bd7466a9ff72ea3f38dc164ec9d8883b73b88a00997cdaf445"
   license "MIT"
   head "https://github.com/wmxscott/switchboard.git", branch: "main"
 
