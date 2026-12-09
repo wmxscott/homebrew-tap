@@ -1,8 +1,8 @@
 class Wkt < Formula
   desc "Git worktrees, opened as tmux sessions or Herdr workspaces on request"
   homepage "https://github.com/wmxscott/wkt"
-  url "https://github.com/wmxscott/wkt/archive/refs/tags/v2.4.0.tar.gz"
-  sha256 "e2acb54f67e02cb0c67572922477cc970ae2ea74e3d6843e950ab6317c814f1c"
+  url "https://github.com/wmxscott/wkt/archive/refs/tags/v2.5.0.tar.gz"
+  sha256 "4edf661109e66625776a857c3c6b1823ea3f6dddc0b6ccb4857947b2dd2e581d"
   license "MIT"
   head "https://github.com/wmxscott/wkt.git", branch: "main"
 
